@@ -1,0 +1,10 @@
+# IDE
+.vscode/
+
+# Compiled
+*.exe
+*.out
+*.obj
+*.o
+*.ilk
+*.pdb
